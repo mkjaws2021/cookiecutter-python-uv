@@ -1,11 +1,11 @@
 # cookiecutter-python-uv
 
-[![License](https://img.shields.io/github/license/mkjaws/cookiecutter-python-uv)](https://github.com/mkjaws/cookiecutter-python-uv/blob/master/LICENSE)
+[![License](https://img.shields.io/github/license/mkjaws2021/cookiecutter-python-uv)](https://github.com/mkjaws2021/cookiecutter-python-uv/blob/master/LICENSE)
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://docs.astral.sh/uv)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![Markdown style: rumdl](https://img.shields.io/badge/md%20style-rumdl-000000.svg)](https://rumdl.dev)
 [![ty](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ty/main/assets/badge/v0.json)](https://github.com/astral-sh/ty)
-[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/mkjaws/cookiecutter-python-uv/test.yml?branch=master&logo=github-actions)](https://github.com/mkjaws/cookiecutter-python-uv/actions)
+[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/mkjaws2021/cookiecutter-python-uv/test.yml?branch=master&logo=github-actions)](https://github.com/mkjaws2021/cookiecutter-python-uv/actions)
 
 [Cookiecutter](https://github.com/cookiecutter/cookiecutter) for setting up [uv](https://docs.astral.sh/uv) projects with all the necessary features for modern python development.
 
@@ -37,7 +37,7 @@ curl -sS https://webi.sh/gh | sh
 
 ```sh
 # Use cookiecutter to create a project from this template
-uvx cookiecutter gh:mkjaws/cookiecutter-python-uv
+uvx cookiecutter gh:mkjaws2021/cookiecutter-python-uv
 ```
 
 The cookiecutter will automagically:

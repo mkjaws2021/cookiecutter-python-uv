@@ -9,4 +9,4 @@
 
 ## Credits
 
-This package was created with [Cookiecutter](https://github.com/cookiecutter/cookiecutter) and the [mkjaws/cookiecutter-python-uv](https://github.com/mkjaws/cookiecutter-python-uv) project template by Mahesh Jayaraj.
+This package was created with [Cookiecutter](https://github.com/cookiecutter/cookiecutter) and the [mkjaws2021/cookiecutter-python-uv](https://github.com/mkjaws2021/cookiecutter-python-uv) project template by Mahesh Jayaraj.
