@@ -2,7 +2,7 @@
     "project_name": "UV Project",
     "package_name": "{{cookiecutter.project_name.lower().replace(' ', '_').replace('-', '_')}}",
     "author_name": "mahesh jayaraj",
-    "github_username": "mkaws2021@gmail.com",
+    "github_username": "mkjaws2021",
     "project_url": "https://github.com/{{cookiecutter.github_username}}/{{cookiecutter.package_name}}",
     "dependencies": "",
     "dev_dependencies": "",
