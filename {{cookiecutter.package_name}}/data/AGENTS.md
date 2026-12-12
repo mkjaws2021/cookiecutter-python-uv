@@ -23,6 +23,7 @@ relevant one before working; do not change code without consulting it.
 | `debug-code` | Tracking down a bug, failing test, or traceback |
 | `optimize-code` | Making measured slow or memory-heavy code faster or leaner |
 | `cleanup-code` | Tidying without changing behavior |
+| `setup-git-hooks` | Creating or updating `prek.toml` or `.pre-commit-config.yaml` |
 
 ## Build & check commands
 
